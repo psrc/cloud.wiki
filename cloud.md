@@ -20,7 +20,7 @@ Other default settings include preset environment variables, as follows:
 - `OPUS_DATA_PATH=E:\opusgit\urbansim_data\data`
 - `PYTHONPATH=E:\opusgit\urbansim`
 
-When building machines from the aws-model01 image, these variables should be defined automatically.
+When building machines from the aws-model01 image, these variables should be defined automatically. Note that a user may need to log in once before a newly-imaged machine is available on the local network.
 
 Amazon cloud servers are [managed remotely](https://549412163960.signin.aws.amazon.com/console). See Piset for account access. From this portal, different instance types (memory capacity, processor capability) can be selected. Machines may also be started/stopped/paused. When not in immediate use, all servers should be stopped or in use as a cost-effective micro version. The current instance type recommendations for modeling are as follows:
 - full integrated runs: r5.8xlarge
