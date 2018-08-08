@@ -5,6 +5,10 @@ This code base can be used on any server (in-house or remote/virtual). Four AWS 
 - aws-model03
 - aws-model04
 - aws-model05
+- aws-model06
+- aws-model07
+- aws-model08
+- aws-model09
 
 These machines images were created from aws-model01, and include identical verisons of software. The original installers used for these are available at `R:\Urbansim\integration`. The base sofware versions are as follows:
 - Anaconda2-4.3.1-Windows-x86_64.exe
@@ -31,7 +35,7 @@ A uniform virtual environment called `model` is used for Urbansim, Soundcast, an
 **Activate this environment before beginning runs from the Anaconda prompt with `activate model`**
 
 # Emme
-Emme is set up for all current servers. The following instructions are for setting up new machines. New images should include the software installed, but access and authorization must be granted before the software can be used for modeling.
+Emme is set up for all current servers 1,3,4, and 5. The following instructions are for setting up new machines. New images should include the software installed, but access and authorization must be granted before the software can be used for modeling.
 
 ## Authorization Files and Keys
 * Open INRO Software Manager (running in background - a hat icon in the right-bottom of the screen, or open from Emme install directory)
