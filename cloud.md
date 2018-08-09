@@ -29,10 +29,11 @@ Amazon cloud servers are [managed remotely](https://549412163960.signin.aws.amaz
 
 To make these changes, visit the EC2 tab and view instances. Right click on the machine to be used and select Instance State or Change Instance Type. AWS server are accessed the same as for local servers, using the shared modeler account. 
 
-# Virtual Environments
+# Virtual Environment
 A uniform virtual environment called `model` is used for Urbansim, Soundcast, and integrated modeling. The latest version is stored within this repository at `spec\model-spec.yml`. This is also available on the network drive at `R:\Urbansim\integration\model-spec.yml`. 
 
-The virtual environment may need to be manually installed on each server if this script is unable to do so. To create the virtual environment, open the Anaconda prompt from the server and enter
+The virtual environment should be automatically installed on new machine images, but may need to be manually installed on certain servers, or may need to be reinstalled to ensure latest version is used. To create the virtual environment, open the Anaconda prompt from the server and enter:
+
 `conda env create -f R:\urbansim\integration\model-spec.yml`
 
 **Activate this environment before beginning runs from the Anaconda prompt with `activate model`**
