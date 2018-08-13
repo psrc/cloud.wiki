@@ -42,9 +42,10 @@ The virtual environment should be automatically installed on new machine images,
 For a new machine, **local drives must be given full permissions for all users**. 
 - right-click on the E drive and select the Security tab
 - Edit permissions to allow 'Everyone' and 'Users' to Modify files. Under Advanced Security Settings in the main Security tab, ensure that the controls apply to "This folder, subfolder, and files."
+- Additionally, ensure that the Anaconda prompt is *not run as administrator. To set the prompt to not run as admin by default, right-click the icon to get to the properties -> Shortcut -> Advanced -> Uncheck "Run as administrator".
 
 # Emme
-Emme is set up for all current servers 1,3,4, and 5. The following instructions are for setting up new machines. New images should include the software installed, but access and authorization must be granted before the software can be used for modeling.
+Emme is set up for all current servers 1,3,4, and 5. The following instructions are for setting up new machines. New images should include the software installed, but access and authorization must be granted before the software can be used for modeling. 
 
 ## Authorization Files and Keys
 * Open INRO Software Manager (running in background - a hat icon in the right-bottom of the screen, or open from Emme install directory)
