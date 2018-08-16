@@ -71,6 +71,6 @@ Open Emme Desktop to ensure the correct virtual environment is accessible to Emm
 
 # Troubleshooting
 To re-start an Urbansim run (integrated or non-integrated) at a specific year:
-- Navigate to the opus_core\tools directory to find the restart_run.py script
+- Navigate to the `opusgit\urbansim\opus_core\tools` directory to find the restart_run.py script
 - Restart a run from a terminal. For example, for run run_32.run_2016_10_17_15_00
     - `python restart_run 32 2031 -p psrc_parcel`
