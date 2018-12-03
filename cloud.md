@@ -60,6 +60,10 @@ Emme is set up for all current servers 1,3,4, and 5. The following instructions 
         * aws-model03 | 10.10.10.203:5170 (modelsrv3)
         * aws-model04 | 10.10.10.206:5170 (modelsrv6)
         * aws-model05 | 10.10.10.205:5170 (modelsrv5)
+        * aws-model06 | modelsrv2
+        * aws-model07 | modelsrv1
+        * aws-model08 | modelsrv4
+        * aws-model09 | modelsrv7
 
 ## Set Emme Python Settings
 Open Emme Desktop to ensure the correct virtual environment is accessible to Emme
