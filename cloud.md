@@ -61,7 +61,7 @@ Emme is set up for all current servers 1,3,4, and 5. The following instructions 
         * aws-model04 | modelsrv6
         * aws-model05 | modelsrv8
         * aws-model06 | modelsrv5
-        * aws-model07 | modelsrv
+        * aws-model07 | modelsrv7
         * aws-model08 | modelsrv
         * aws-model09 | modelsrv
 
