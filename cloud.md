@@ -56,14 +56,14 @@ Emme is set up for all current servers 1,3,4, and 5. The following instructions 
     * Reopen the INRO Software Manager -> Emme -> Add Authorization -> "I already have an authorization file" and select the copied authorization file. 
     * If a license is not available see Step 3 from [this reference](https://github.com/psrc/soundcast/wiki/Cloud-information). Licenses can be used by a single machine at a time and must first be available (deactivated) from one of the on-site servers before they are accessible for AWS machines. The following list details the key mapping between on-site servers and AWS machines:
 
-        * aws-model01 | 10.10.10.208:5170 (modelsrv2)
-        * aws-model03 | 10.10.10.203:5170 (modelsrv1)
-        * aws-model04 | 10.10.10.206:5170 (modelsrv6)
-        * aws-model05 | 10.10.10.205:5170 (modelsrv8)
-        * aws-model06 | modelsrv2
-        * aws-model07 | modelsrv1
-        * aws-model08 | modelsrv4
-        * aws-model09 | modelsrv7
+        * aws-model01 | modelsrv2
+        * aws-model03 | modelsrv1
+        * aws-model04 | modelsrv6
+        * aws-model05 | modelsrv8
+        * aws-model06 | modelsrv5
+        * aws-model07 | modelsrv
+        * aws-model08 | modelsrv
+        * aws-model09 | modelsrv
 
 ## Set Emme Python Settings
 Open Emme Desktop to ensure the correct virtual environment is accessible to Emme
