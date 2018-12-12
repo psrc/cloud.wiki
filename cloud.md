@@ -62,8 +62,8 @@ Emme is set up for all current servers 1,3,4, and 5. The following instructions 
         * aws-model05 | modelsrv8
         * aws-model06 | modelsrv5
         * aws-model07 | modelsrv7
-        * aws-model08 | modelsrv3
-        * aws-model09 | modelsrv
+        * aws-model08 | modelsrv4
+        * aws-model09 | modelsrv8
 
 ## Set Emme Python Settings
 Open Emme Desktop to ensure the correct virtual environment is accessible to Emme
