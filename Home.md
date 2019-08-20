@@ -1,2 +1,2 @@
-- [Initial Machine Setup](https://github.com/psrc/cloud/wiki/AWS-Machine-Set-Up)
+- [Initial Machine Setup](https://github.com/psrc/cloud/wiki/Initial-Server-Setup)
 - [Refreshing Machines (Vision 2050)](https://github.com/psrc/cloud/wiki/Refreshing-Machines)
