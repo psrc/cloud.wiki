@@ -9,5 +9,5 @@
     - `python cloud_setup.py vision2050_integrated.ini`
 - Check that the machine has been updated and skim file dates match the archive. Check the input_configuration files have valid input paths, model years, and that tolls are applied as expected. 
 - Check that an Emme key is available (see [this reference](https://github.com/psrc/soundcast/wiki/Cloud-information) for key management in the Soundcast wiki
-- Check that ~140 GB of space is available
+- Check for sufficient space (~50 GB for urbansim, ~150 for *each* Soundcast run, so up to 400+ GB may be needed). 
 - Start process in urbansim as detailed at http://twiki/Data/StartAnUrbanSimSimulationUsingLUVSetup
