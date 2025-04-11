@@ -7,12 +7,12 @@ To set up new machine:
     - yaml install file to be created but likely won't work for all libraries
     - conda env create --name urbansim python=2.7
     - pip install:
-        - **numpy (numpy-mkl build should provide better performance; note: cannot be redistributed without Intel license)
-        - scipy
-        - lxml
-        - setuptools
-        - sqlalchemy
-        - h5py**
+        - **numpy** (numpy-mkl build should provide better performance; note: cannot be redistributed without Intel license)
+        - **scipy**
+        - **lxml**
+        - **setuptools**
+        - **sqlalchemy**
+        - **h5py**
     - install **elixir** from egg
     - install **pyqt4** from wheel
         
