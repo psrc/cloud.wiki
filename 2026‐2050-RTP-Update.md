@@ -11,7 +11,7 @@ To set up new machine:
         - **scipy**
         - **lxml==4.1.1**
         - **setuptools**
-        - **sqlalchemy**
+        - **sqlalchemy==0.7.8**
         - **h5py**
     - install **elixir** from egg
     - install **pyqt4** from wheel
