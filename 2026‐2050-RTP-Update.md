@@ -9,7 +9,7 @@ To set up new machine:
     - pip install:
         - **numpy** (numpy-mkl build should provide better performance; note: cannot be redistributed without Intel license)
         - **scipy**
-        - **lxml**
+        - **lxml==4.1.1**
         - **setuptools**
         - **sqlalchemy**
         - **h5py**
